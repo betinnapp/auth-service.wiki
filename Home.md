@@ -7,7 +7,7 @@ Request:
 authorization: 
 ```JSON
 { 
-    "user": "user"
+    "user": "user",
     "password": "password"
 }
 ```
